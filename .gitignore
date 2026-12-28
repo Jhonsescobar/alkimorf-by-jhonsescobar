@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+kerja/
+*.wav
+*.mp4
+*.raw
